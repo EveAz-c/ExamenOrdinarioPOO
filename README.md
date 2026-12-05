@@ -173,19 +173,19 @@ En cambio, **Heroe–Inventario sí es composición:** el héroe crea su propio 
 ## Capturas de ejecución
 
 ### 1. Creación de personajes e inventarios
-![Creación de personajes e inventarios](capturas/image-6.png)
+![Creación de personajes e inventarios](docs/capturas/image-6.png)
 
 ### 2. Formación del equipo
-![Formación del equipo](capturas/image-7.png)
+![Formación del equipo](docs/capturas/image-7.png)
 
 ### 3. Combate en la mazmorra
-![Combate en la mazmorra](capturas/image-2.png)
+![Combate en la mazmorra](docs/capturas/image-2.png)
 
 ### 4. Personajes eliminados y objetos en el suelo
-![Personajes eliminados y objetos en el suelo](capturas/image-3.png)
+![Personajes eliminados y objetos en el suelo](docs/capturas/image-3.png)
 
 ### 5. Después de la mazmorra
-![Después de la mazmorra](capturas/image-4.png)
+![Después de la mazmorra](docs/capturas/image-4.png)
 
 ### 6. Historial de combates
-![Historial de combates](capturas/image-5.png)
+![Historial de combates](docs/capturas/image-5.png)
