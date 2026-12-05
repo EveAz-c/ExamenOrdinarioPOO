@@ -149,7 +149,7 @@ Personaje (abstracta)
 
 # Sección II. Diseño (diagrama de clases UML)
 
-![Diagrama de clases](docs/diagrama_clases.png)
+![Diagrama de clases](docs/ExamenPOO.drawio.svg)
 
 **Relaciones del diagrama:**
 
@@ -169,3 +169,23 @@ Personaje (abstracta)
 En cambio, **Heroe–Inventario sí es composición:** el héroe crea su propio inventario con `new Inventario(...)` en su constructor, no lo recibe de fuera, y el inventario deja de existir cuando el héroe muere.
 
 **Equipo–Heroe es agregación** porque, al disolverse el equipo, los héroes siguen existiendo.
+
+## Capturas de ejecución
+
+### 1. Creación de personajes e inventarios
+![Creación de personajes e inventarios](capturas/image-6.png)
+
+### 2. Formación del equipo
+![Formación del equipo](capturas/image-7.png)
+
+### 3. Combate en la mazmorra
+![Combate en la mazmorra](capturas/image-2.png)
+
+### 4. Personajes eliminados y objetos en el suelo
+![Personajes eliminados y objetos en el suelo](capturas/image-3.png)
+
+### 5. Después de la mazmorra
+![Después de la mazmorra](capturas/image-4.png)
+
+### 6. Historial de combates
+![Historial de combates](capturas/image-5.png)
