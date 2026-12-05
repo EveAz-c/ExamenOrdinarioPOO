@@ -189,3 +189,14 @@ En cambio, **Heroe–Inventario sí es composición:** el héroe crea su propio 
 
 ### 6. Historial de combates
 ![Historial de combates](docs/capturas/image-5.png)
+
+## Capturas de Test
+
+### 1. Test de equipos
+![EquipoMazmorra](docs/capturas/EquipoMazmorra.png)
+
+### 2. Test de inventario
+![InventarioTest](docs/capturas/InventarioTest.png)
+
+### 3. Test de personaje
+![PersonajeTest](docs/capturas/PersonajeTest.png)
